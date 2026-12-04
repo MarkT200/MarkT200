@@ -1,32 +1,15 @@
-```
-┌──────────────────────────────────────────┐
-│  MARK@GITHUB:~$ whoami                   │
-│                                          │
-│  > Марк                                  │
-│  > студент / fullstack-разработчик       │
-│  > каждый день учусь новому              │
-└──────────────────────────────────────────┘
-```
+<p align="center">
+  <img src="terminal.svg" alt="terminal" />
+</p>
 
-<p>
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=MarkT200&label=VISITS&color=000000&style=flat-square" alt="visits" />
   <img src="https://img.shields.io/github/followers/MarkT200?label=FOLLOWERS&style=flat-square&color=000000&labelColor=000000" alt="followers" />
 </p>
 
 ---
 
-## > ОБО МНЕ
-
-```
-STATUS   : учусь и строю pet-проекты
-FOCUS    : fullstack (JavaScript / TypeScript / Python)
-LEARNING : каждый день что-то новое
-NEXT     : первые проекты уже скоро
-```
-
----
-
-## > СТЕК
+## > STACK
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" />
@@ -49,7 +32,7 @@ NEXT     : первые проекты уже скоро
 
 ---
 
-## > СТАТИСТИКА
+## > STATS
 
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=MarkT200&show_icons=true&hide_border=false&border_color=ffffff&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&ring_color=ffffff&border_radius=0" />
@@ -62,21 +45,17 @@ NEXT     : первые проекты уже скоро
 
 ---
 
-## > ПРОЕКТЫ
+## > PROJECTS
 
 ```
-[ ] проект 1 ... скоро
-[ ] проект 2 ... скоро
-[ ] проект 3 ... скоро
+[ ] project 1 ... coming soon
+[ ] project 2 ... coming soon
+[ ] project 3 ... coming soon
 ```
-
-<!-- Когда появятся проекты, заменяйте строки, например:
-[x] todo-app ... список задач на React + Node.js
-Закрепите 4-6 лучших репозиториев в профиле (Customize your pins). -->
 
 ---
 
-## > КОНТАКТЫ
+## > CONTACT
 
 <!-- Добавите позже, например:
 <a href="https://t.me/ваш_ник"><img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white" /></a>
@@ -84,5 +63,5 @@ NEXT     : первые проекты уже скоро
 -->
 
 ```
-> скоро здесь появятся ссылки_
+> links coming soon_
 ```
