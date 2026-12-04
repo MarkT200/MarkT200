@@ -32,18 +32,7 @@
 
 ---
 
-## > STATS
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MarkT200&show_icons=true&hide_border=false&border_color=ffffff&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&ring_color=ffffff&border_radius=0" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarkT200&layout=compact&hide_border=false&border_color=ffffff&bg_color=000000&title_color=ffffff&text_color=ffffff&border_radius=0" />
-</p>
-
-<p>
-  <img src="https://streak-stats.demolab.com/?user=MarkT200&background=000000&border=ffffff&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff&border_radius=0" />
-</p>
-
----
 
 ## > PROJECTS
 
