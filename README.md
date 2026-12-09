@@ -32,8 +32,6 @@
 
 ---
 
-
-
 ## > PROJECTS
 
 ```
@@ -54,3 +52,13 @@
 ```
 > links coming soon_
 ```
+
+---
+
+## > CERTIFICATIONS
+
+<p align="center">
+  <a href="https://www.credly.com/badges/59715cd6-820c-4b52-8f18-6d85673b7729/public_url">
+    <img src="badge.png" alt="Credly Badge" width="150" />
+  </a>
+</p>
