@@ -67,7 +67,7 @@
 </p>
 
 <p align="center">
-  <a href="cisco-cert-1.pdf"><img src="cert1.png" alt="Cisco Certificate 1" width="300" /></a>
+ 
   <a href="cisco-cert-2.pdf"><img src="cert2.png" alt="Cisco Certificate 2" width="300" /></a>
 </p>
 
