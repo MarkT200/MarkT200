@@ -59,7 +59,10 @@
 
 <p align="center">
   <a href="https://www.credly.com/badges/59715cd6-820c-4b52-8f18-6d85673b7729/public_url">
-    <img src="badge.png" alt="Credly Badge" width="150" />
+    <img src="badge.png" alt="Credly Badge 1" width="150" />
+  </a>
+  <a href="https://www.credly.com/badges/0b1e59af-90aa-40ff-9a0f-45604791ee24/public_url">
+    <img src="core-generative-ai-skills.png" alt="Core Generative AI Skills" width="150" />
   </a>
 </p>
 
